@@ -31,7 +31,7 @@ export default function LoginPage() {
 
     if (data.session) {
       router.refresh()
-      router.push('/onboarding')
+      router.push('/dashboard')
       return
     }
 
@@ -58,7 +58,7 @@ export default function LoginPage() {
 
     if (data.session) {
       router.refresh()
-      router.push('/onboarding')
+      router.push('/dashboard')
       return
     }
 
